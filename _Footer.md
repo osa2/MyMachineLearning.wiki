@@ -1,0 +1,1 @@
+copyright reserved by osa2, 2016.
